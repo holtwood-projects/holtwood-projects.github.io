@@ -5,6 +5,9 @@ build-workbench 组织门户站点，一个以 index.html 实现的静态单页�
 
 ## [Unreleased]
 
+_(暂无)_
+
+## [v0.1.0] - 2026-09-28
 ### 新增
 
 - 新增组织门户首页 index.html（项目卡片单页），并补充 LICENSE 与 README。
